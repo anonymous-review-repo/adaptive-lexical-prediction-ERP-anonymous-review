@@ -11,4 +11,4 @@ The repository currently contains the following files:
 
 - lexical_decision_analyses.zip: A .zip folder containing the R code and data for the lexical decision study reported in the Supplementary Materials
 
-The repository also contains the release “EEG_data.zip”. This .zip folder contains the data files for the ERP_analyses.zip code. Please unzip this file and place it in the ERP_analyses folder before running the analysis code.
+The repository also contains the release “EEG_data”. This release includes a .zip folder containing the data files for the ERP_analyses.zip code. Please download this file, unzip it, and place it in the ERP_analyses folder before running the analysis code.
